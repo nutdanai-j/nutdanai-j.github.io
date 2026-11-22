@@ -23,7 +23,7 @@ Google Play: https://play.google.com/store/apps/details?id=de.buzzwoo.rlax
 - Co-developed SwiftUI features and App Store releases for the iOS app (10.5K downloads in 2026)
 - Cut Google Play user-perceived crash rate from 11% to 1.5% by triaging Sentry reports and fixing root causes
 - Integrated Omise card payments end to end into the RLAX Android booking flow
-- Migrated XML and Fragment screens to Jetpack Compose and built the Home Care booking vertical in Compose
+- Migrated most of the app from XML and Fragment screens to Jetpack Compose, including the new Home Care booking vertical
 - Fixed cold-start, Compose list-key and fragment-lifecycle crashes, then added a startup test to catch regressions
 - Built in-app chat with Firestore, push notifications, deep links and read receipts
 - Built a Play vitals tool that clusters crashes and ANRs per build, then fixed the app's largest crash cluster
