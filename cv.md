@@ -124,7 +124,7 @@ Chiang Mai, Thailand
 - Languages: Kotlin, Swift, Dart, Java, Objective-C
 - Mobile UI: Jetpack Compose, SwiftUI, Flutter, Flutter Web, Flutter platform channels (Swift, Kotlin), Android Views, UIKit
 - Architecture: MVVM, Clean Architecture, BLoC, Provider / Riverpod, Kotlin Multiplatform (KMM/KMP), Dependency injection (Dagger, Koin), Modularization, Server-driven UI
-- Data & Networking: Retrofit, Ktor, SQLDelight, kotlinx.serialization, Room, Firebase, REST APIs / JSON, OAuth, Offline support, Push notifications (FCM), In-app purchases (StoreKit, Play Billing, RevenueCat), Payments (Omise, PromptPay), Deep links
+- Data & Networking: Retrofit, kotlinx.serialization, Room, Firebase, REST APIs / JSON, OAuth, Offline support, Push notifications (FCM), In-app purchases (StoreKit, Play Billing, RevenueCat), Payments (Omise, PromptPay), Deep links
 - Concurrency & Testing: Kotlin Coroutines & Flow, Swift Concurrency (async/await), XCTest, JUnit, Compose UI tests, Flutter widget & unit tests, BDD (Gherkin)
 - CI/CD & Release: fastlane, GitLab CI, Gradle (build variants, flavors), Google Play Console, App Store Connect, Firebase App Distribution, SonarQube, Git
 - Monitoring & Analytics: Firebase Crashlytics, Sentry, Firebase Analytics, Mixpanel, Performance monitoring, Android Studio Profiler, Memory leak analysis, Crash & ANR analysis (Play vitals)
