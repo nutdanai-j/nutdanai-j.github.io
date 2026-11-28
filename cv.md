@@ -34,6 +34,7 @@ Stack: Flutter, GetX, just_audio, ffmpeg, Firebase
 Google Play: https://play.google.com/store/apps/details?id=de.buzzwoo.BedtimeDonations · App Store: https://apps.apple.com/app/id6751262460
 - Built the Royal Society for Blind Children's audiobook app, recognised at Cannes Lions and the Webby Awards
 - Developed the app alone from first commit to App Store and Google Play release (5K+ iOS, 1K+ Android downloads)
+- Shaped an accessibility-first UX and made the app work with VoiceOver and TalkBack, using semantic labels and focus order
 - Built an EPUB reader that records the user's voice with sentence highlighting, plus an audiobook player with lock-screen controls
 - Built a custom card-swipe carousel with hand-tuned Flutter animations
 
@@ -122,7 +123,7 @@ Chiang Mai, Thailand
 
 ## Skills
 - Languages: Kotlin, Swift, Dart, Java, Objective-C
-- Mobile UI: Jetpack Compose, SwiftUI, Flutter, Flutter Web, Flutter platform channels (Swift, Kotlin), Android Views, UIKit
+- Mobile UI: Jetpack Compose, SwiftUI, Flutter, Flutter Web, Flutter platform channels (Swift, Kotlin), Android Views, UIKit, Accessibility (VoiceOver, TalkBack, semantics)
 - Architecture: MVVM, Clean Architecture, BLoC, Provider / Riverpod, Kotlin Multiplatform (KMM/KMP), Dependency injection (Dagger, Koin), Modularization, Server-driven UI
 - Data & Networking: Retrofit, kotlinx.serialization, Room, Firebase, REST APIs / JSON, OAuth, Offline support, Push notifications (FCM), In-app purchases (StoreKit, Play Billing, RevenueCat), Payments (Omise, PromptPay), Deep links
 - Concurrency & Testing: Kotlin Coroutines & Flow, Swift Concurrency (async/await), XCTest, JUnit, Compose UI tests, Flutter widget & unit tests, BDD (Gherkin)
