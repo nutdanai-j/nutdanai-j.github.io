@@ -4,7 +4,7 @@ Senior Mobile Developer — iOS · Android · Flutter · KMP
 Email: nutdanai.jantarawong@gmail.com | LinkedIn: linkedin.com/in/nutdanai-jantarawong | Web: nutdanai-j.github.io | Chiang Mai, Thailand (UTC+7) · Remote, EU/US overlap
 
 ## Summary
-Senior mobile developer with 14 years shipping iOS, Android, Flutter and Kotlin Multiplatform apps for German, Swiss and Thai clients. Built BUZZWOO!'s in-house RLAX booking app on Android (4.9-star rating, 10K+ downloads, 73 releases), mentors Flutter developers and built the company's AI plugin for mobile developers. Sole app developer of the Royal Society for Blind Children's audiobook app, recognised at Cannes Lions and the Webby Awards.
+Senior mobile developer with 14 years shipping iOS, Android, Flutter and Kotlin Multiplatform apps for German, Swiss, UK and Thai clients. Built BUZZWOO!'s in-house RLAX booking app on Android (4.9-star rating, 10K+ downloads, 73 releases), mentors Flutter developers and built the company's AI plugin for mobile developers. Sole app developer of the Royal Society for Blind Children's audiobook app, recognised at Cannes Lions and the Webby Awards.
 
 ## Experience
 
@@ -68,7 +68,7 @@ Google Play: https://play.google.com/store/apps/details?id=com.meetyourmaster.ap
 - Built the video-learning app from the first commit through its production 2.0 launch
 - Implemented subscriptions and per-course purchases on both stores, plus encrypted offline video downloads
 - Shipped on-device ML Kit text recognition that reads redeem codes from the camera, plus social sign-in and Chromecast
-- Bridged the native iOS video player and Android ExoPlayer into Flutter through platform channels
+- Bridged native iOS AVPlayer and Android ExoPlayer into Flutter through platform channels
 
 **ORS** · Lead Flutter Developer · Flutter · iOS · Android (2022 – 2026)
 Stack: Flutter, Firebase Cloud Messaging, QR scanning, fastlane
@@ -104,7 +104,7 @@ Stack: Kotlin, fastlane, HockeyApp
 Stack: Kotlin, Dagger, RxJava, Retrofit, JW Player, Chromecast
 - Built login, tablet layouts, IMA video ads, privacy center and Chromecast support for a Kotlin streaming app
 - Set up GitLab CI, fastlane and SonarQube, and led the AndroidX migration
-- Started an Apple TV client prototype with TVML and Swift
+- Started an Apple TV client prototype with TVML, Swift and JW Player
 
 **Porsche Press Kit** · Android Developer · Android (2017 – 2018)
 Stack: Java, GitLab CI, fastlane, SonarQube
