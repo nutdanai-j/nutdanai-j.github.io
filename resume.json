@@ -420,7 +420,7 @@
         "MVVM",
         "Clean Architecture",
         "BLoC",
-        "Provider / Riverpod",
+        "GetX",
         "Kotlin Multiplatform (KMM/KMP)",
         "Dependency injection (Dagger, Koin)",
         "Modularization",
