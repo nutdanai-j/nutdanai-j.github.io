@@ -84,7 +84,7 @@ Stack: Flutter Web, Dart, Docker, JIRA, Bitbucket
 **RLAX Therapist** · Lead Flutter Developer · Flutter · iOS · Android (2020 – 2023)
 Stack: Flutter, BLoC, get_it, freezed, Hive, fastlane
 - Created the therapist-side Flutter app, used by 729 therapists to date, and shipped 64 production releases to both stores
-- Built job broadcast and PromptPay QR payments, letting therapists accept bookings and get paid in-app
+- Built job broadcast and integrated PromptPay QR payments, letting therapists accept bookings and get paid in-app
 - Added Gherkin BDD tests, SonarQube and a GitLab CI pipeline with staging and production lanes
 - Built background location tracking of therapists through platform channels to native iOS and Android location services
 
@@ -124,8 +124,8 @@ Chiang Mai, Thailand
 ## Skills
 - Languages: Kotlin, Swift, Dart, Java, Objective-C
 - Mobile UI: Jetpack Compose, SwiftUI, Flutter, Flutter Web, Flutter platform channels (Swift, Kotlin), Android Views, UIKit, tvOS (TVML), Accessibility (VoiceOver, TalkBack, semantics)
-- Architecture: MVVM, Clean Architecture, BLoC, GetX, Kotlin Multiplatform (KMM/KMP), Dependency injection (Dagger, Koin), Modularization, Server-driven UI
-- Data & Networking: Video playback (AVPlayer, ExoPlayer, JW Player, Chromecast), Retrofit, kotlinx.serialization, Room, Firebase, REST APIs / JSON, OAuth, Offline support, Push notifications (FCM), In-app purchases (StoreKit, Play Billing, RevenueCat), Payments (Omise, PromptPay), Deep links
+- Architecture: MVVM, Clean Architecture, BLoC / Cubit, GetX, Provider / Riverpod, Kotlin Multiplatform (KMM/KMP), Dependency injection (Dagger, Koin), Modularization, Server-driven UI
+- Data & Networking: Video playback (AVPlayer, ExoPlayer, JW Player, Chromecast), Retrofit, kotlinx.serialization, Room, Firebase (Firestore, Authentication), Secure storage, REST APIs / JSON, OAuth, Offline support, Push notifications (FCM), In-app purchases (StoreKit, Play Billing, RevenueCat), Payments (Omise, PromptPay), Deep links
 - Concurrency & Testing: Kotlin Coroutines & Flow, Swift Concurrency (async/await), XCTest, JUnit, Compose UI tests, Flutter widget & unit tests, BDD (Gherkin)
 - CI/CD & Release: fastlane, GitLab CI, Gradle (build variants, flavors), Google Play Console, App Store Connect, Firebase App Distribution, SonarQube, Git
 - Monitoring & Analytics: Firebase Crashlytics, Sentry, Firebase Analytics, Mixpanel, Performance monitoring, Android Studio Profiler, Memory leak analysis, Crash & ANR analysis (Play vitals)

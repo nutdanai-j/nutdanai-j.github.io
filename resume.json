@@ -262,7 +262,7 @@
       "endDate": "2023-05",
       "highlights": [
         "Created the therapist-side Flutter app, used by 729 therapists to date, and shipped 64 production releases to both stores",
-        "Built job broadcast and PromptPay QR payments, letting therapists accept bookings and get paid in-app",
+        "Built job broadcast and integrated PromptPay QR payments, letting therapists accept bookings and get paid in-app",
         "Added Gherkin BDD tests, SonarQube and a GitLab CI pipeline with staging and production lanes",
         "Built background location tracking of therapists through platform channels to native iOS and Android location services"
       ],
@@ -419,8 +419,9 @@
       "keywords": [
         "MVVM",
         "Clean Architecture",
-        "BLoC",
+        "BLoC / Cubit",
         "GetX",
+        "Provider / Riverpod",
         "Kotlin Multiplatform (KMM/KMP)",
         "Dependency injection (Dagger, Koin)",
         "Modularization",
@@ -434,7 +435,8 @@
         "Retrofit",
         "kotlinx.serialization",
         "Room",
-        "Firebase",
+        "Firebase (Firestore, Authentication)",
+        "Secure storage",
         "REST APIs / JSON",
         "OAuth",
         "Offline support",
