@@ -4,7 +4,7 @@ Senior Mobile Developer · iOS · Android · Flutter
 Email: nutdanai.jantarawong@gmail.com | LinkedIn: linkedin.com/in/nutdanai-jantarawong | Web: nutdanai-j.github.io | Chiang Mai, Thailand (UTC+7) · Open to remote or relocation
 
 ## Summary
-Senior mobile developer with 14 years shipping iOS, Android, Flutter and Kotlin Multiplatform apps for German, Swiss, UK and Thai clients. Built BUZZWOO!'s in-house RLAX booking app on Android (4.9-star rating, 10K+ downloads, 73 releases), mentors Flutter developers and built the company's AI plugin for mobile developers. Sole app developer of the Royal Society for Blind Children's audiobook app, recognised at Cannes Lions and the Webby Awards.
+Senior mobile developer with 14 years shipping iOS, Android, Flutter and Kotlin Multiplatform apps for German, Swiss, UK and Thai clients. Built BUZZWOO!'s in-house RLAX booking app on Android (4.9-star rating, 10K+ downloads, 73 releases), mentors Flutter developers and built the company's AI plugin for mobile developers. Sole mobile developer of the Royal Society for Blind Children's audiobook app, recognised at Cannes Lions and the Webby Awards.
 
 ## Experience
 
@@ -42,7 +42,7 @@ Google Play: https://play.google.com/store/apps/details?id=de.buzzwoo.BedtimeDon
 Stack: SwiftUI, Jetpack Compose, RevenueCat, Firebase Cloud Messaging, fastlane
 - Led native iOS and Android delivery for a youth football training product in a four-person team (PM, backend, two mobile)
 - Co-designed drill API contracts with the backend developer, then built server-driven training plans and benchmark tests on iOS and Android
-- Authored all 65 architecture decision records, driving choices from server-driven drills and locale handling to error flows
+- Authored all 65 architecture decision records, weighing trade-offs for server-driven drills, localization and error flows
 - Delivered iOS and Android features in parallel by directing seven Claude Code agents from reviewed plans and ADRs
 - Reviewed 71 teammate merge requests; with automated review and smaller MRs, median turnaround fell from 24 to under 2 hours
 - Integrated subscriptions with RevenueCat, StoreKit and Play Billing, plus push notifications and a native video player
@@ -124,8 +124,8 @@ Chiang Mai, Thailand
 ## Skills
 - Languages: Kotlin, Swift, Dart, Java, Objective-C
 - Mobile UI: Jetpack Compose, SwiftUI, Flutter, Flutter Web, Flutter platform channels (Swift, Kotlin), Android Views, UIKit, tvOS (TVML), Accessibility (VoiceOver, TalkBack, semantics)
-- Architecture: MVVM, Clean Architecture, BLoC / Cubit, GetX, Provider / Riverpod, Kotlin Multiplatform (KMM/KMP), Dependency injection (Dagger, Koin), Modularization, Server-driven UI
-- Data & Networking: Video playback (AVPlayer, ExoPlayer, JW Player, Chromecast), Retrofit, kotlinx.serialization, Room, Firebase (Firestore, Authentication), Secure storage, REST APIs / JSON, OAuth, Offline support, Push notifications (FCM), In-app purchases (StoreKit, Play Billing, RevenueCat), Payments (Omise, PromptPay), Deep links
+- Architecture: MVVM, Clean Architecture, State management (BLoC / Cubit, GetX, Provider / Riverpod), Kotlin Multiplatform (KMM/KMP), Dependency injection (Dagger, Koin), Modularization, Server-driven UI
+- Data & Networking: Video playback (AVPlayer, ExoPlayer, JW Player, Chromecast), Retrofit, kotlinx.serialization, Room, Firebase (Firestore, Authentication), Secure storage, REST APIs / JSON, API contract design, OAuth, Offline support, Push notifications (FCM), In-app purchases (StoreKit, Play Billing, RevenueCat), Payments (Omise, PromptPay), Deep links
 - Concurrency & Testing: Kotlin Coroutines & Flow, Swift Concurrency (async/await), XCTest, JUnit, Compose UI tests, Flutter widget & unit tests, BDD (Gherkin), Selenium, Robot Framework, Appium
 - CI/CD & Release: fastlane, GitLab CI, Gradle (build variants, flavors), Google Play Console, App Store Connect, Firebase App Distribution, SonarQube, Git
 - Monitoring & Analytics: Firebase Crashlytics, Sentry, Firebase Analytics, Mixpanel, Performance monitoring, Android Studio Profiler, Memory leak analysis, Crash & ANR analysis (Play vitals)
