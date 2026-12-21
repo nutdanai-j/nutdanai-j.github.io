@@ -44,7 +44,7 @@ Stack: SwiftUI, Jetpack Compose, RevenueCat, Firebase Cloud Messaging, fastlane
 - Co-designed drill API contracts with the backend developer, then built server-driven training plans and benchmark tests on iOS and Android
 - Authored all 65 architecture decision records, driving choices from server-driven drills and locale handling to error flows
 - Delivered iOS and Android features in parallel by directing seven Claude Code agents from reviewed plans and ADRs
-- Reviewed 71 teammate merge requests; median review turnaround fell from 24 hours to under 2 hours after adding automated review
+- Reviewed 71 teammate merge requests; with automated review and smaller MRs, median turnaround fell from 24 to under 2 hours
 - Integrated subscriptions with RevenueCat, StoreKit and Play Billing, plus push notifications and a native video player
 - Built an error-handling system with an error matrix and dedicated error screens on both platforms
 
