@@ -89,10 +89,10 @@ Stack: Flutter, BLoC, get_it, freezed, Hive, fastlane
 - Built background location tracking of therapists through platform channels to native iOS and Android location services
 
 **Nubert nuReality** · Lead Android Developer · Android (2019 – 2023) · nubert.de/en
-Stack: Kotlin, ARCore, Sceneform, MVVM, Dagger, Room
+Stack: Kotlin, Coroutines, ARCore, Sceneform, MVVM, Dagger, Room
 Google Play: https://play.google.com/store/apps/details?id=de.nubert.ar.app
 - Took an AR speaker-placement prototype to a Google Play release (5K+ downloads) and maintained it for four years
-- Fixed recurring memory leaks in AR speaker rendering by optimising 3D model textures and shaders
+- Processed 3D textures on background threads with Kotlin Coroutines and tuned them so AR speakers rendered on lower-spec Android devices
 - Built 3D model placement with move, rotate and scale gestures using ARCore and Sceneform
 - Built custom animations for the AR speaker-placement app
 
@@ -104,7 +104,7 @@ Stack: Kotlin, fastlane, HockeyApp
 Stack: Kotlin, Dagger, RxJava, Retrofit, JW Player, Chromecast
 - Built login, tablet layouts, IMA video ads, privacy center and Chromecast support for a Kotlin streaming app
 - Set up GitLab CI, fastlane and SonarQube, and led the AndroidX migration
-- Started an Apple TV client prototype with TVML, Swift and JW Player
+- Prototyped an Apple TV client with TVML, Swift and JW Player
 
 **Porsche Press Kit** · Android Developer · Android (2017 – 2018)
 Stack: Java, GitLab CI, fastlane, SonarQube
@@ -123,7 +123,7 @@ Chiang Mai, Thailand
 
 ## Skills
 - Languages: Kotlin, Swift, Dart, Java, Objective-C
-- Mobile UI: Jetpack Compose, SwiftUI, Flutter, Flutter Web, Flutter platform channels (Swift, Kotlin), Android Views, UIKit, tvOS (TVML), Accessibility (VoiceOver, TalkBack, semantics)
+- Mobile UI: Jetpack Compose, SwiftUI, Flutter, Flutter Web, Flutter platform channels (Swift, Kotlin), Android Views (XML layouts), UIKit, tvOS (TVML), Accessibility (VoiceOver, TalkBack, semantics)
 - Architecture: MVVM, Clean Architecture, State management (BLoC / Cubit, GetX, Provider / Riverpod), Kotlin Multiplatform (KMM/KMP), Dependency injection (Dagger, Koin), Modularization, Server-driven UI
 - Data & Networking: Video playback (AVPlayer, ExoPlayer, JW Player, Chromecast), Retrofit, kotlinx.serialization, Room, Firebase (Firestore, Authentication), Secure storage, REST APIs / JSON, API contract design, OAuth, Offline support, Push notifications (FCM), In-app purchases (StoreKit, Play Billing, RevenueCat), Payments (Omise, PromptPay), Deep links
 - Concurrency & Testing: Kotlin Coroutines & Flow, Swift Concurrency (async/await), XCTest, JUnit, Compose UI tests, Flutter widget & unit tests, BDD (Gherkin), Selenium, Robot Framework, Appium
@@ -134,7 +134,7 @@ Chiang Mai, Thailand
 - AI in Apps: On-device ML (Google ML Kit text recognition), AR & camera (ARCore, OpenGL ES shaders)
 
 ## Education
-- B.S. Software Engineering, Chiang Mai University (2009 – 2012)
+- B.S. Software Engineering, Chiang Mai University (2009 – 2013)
 
 ## Awards
 - Webby People's Voice (Accessibility & Inclusion), Cannes Lions 3× Bronze, One Show Gold, NYF Grand Prix, Bedtime Donations campaign for the Royal Society for Blind Children (2026): sole Flutter developer of the recognised app

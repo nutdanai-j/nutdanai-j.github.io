@@ -288,12 +288,13 @@
       "url": "https://nubert.de/en",
       "highlights": [
         "Took an AR speaker-placement prototype to a Google Play release (5K+ downloads) and maintained it for four years",
-        "Fixed recurring memory leaks in AR speaker rendering by optimising 3D model textures and shaders",
+        "Processed 3D textures on background threads with Kotlin Coroutines and tuned them so AR speakers rendered on lower-spec Android devices",
         "Built 3D model placement with move, rotate and scale gestures using ARCore and Sceneform",
         "Built custom animations for the AR speaker-placement app"
       ],
       "keywords": [
         "Kotlin",
+        "Coroutines",
         "ARCore",
         "Sceneform",
         "MVVM",
@@ -335,7 +336,7 @@
       "highlights": [
         "Built login, tablet layouts, IMA video ads, privacy center and Chromecast support for a Kotlin streaming app",
         "Set up GitLab CI, fastlane and SonarQube, and led the AndroidX migration",
-        "Started an Apple TV client prototype with TVML, Swift and JW Player"
+        "Prototyped an Apple TV client with TVML, Swift and JW Player"
       ],
       "keywords": [
         "Kotlin",
@@ -408,7 +409,7 @@
         "Flutter",
         "Flutter Web",
         "Flutter platform channels (Swift, Kotlin)",
-        "Android Views",
+        "Android Views (XML layouts)",
         "UIKit",
         "tvOS (TVML)",
         "Accessibility (VoiceOver, TalkBack, semantics)"
@@ -517,7 +518,7 @@
       "studyType": "B.S.",
       "area": "Software Engineering",
       "startDate": "2009",
-      "endDate": "2012"
+      "endDate": "2013"
     }
   ],
   "awards": [
