@@ -4,16 +4,16 @@ Senior Mobile Developer · iOS · Android · Flutter
 Email: nutdanai.jantarawong@gmail.com | LinkedIn: linkedin.com/in/nutdanai-jantarawong | Web: nutdanai-j.github.io | Chiang Mai, Thailand (UTC+7) · Open to remote or relocation
 
 ## Summary
-Senior mobile developer with 14 years shipping iOS, Android, Flutter and Kotlin Multiplatform apps for German, Swiss, UK and Thai clients. Built BUZZWOO!'s in-house RLAX booking app on Android (4.9-star rating, 10K+ downloads, 73 releases) and the company's AI plugin for mobile developers. Mentors Flutter developers. Sole mobile developer of the Royal Society for Blind Children's audiobook app, recognized at Cannes Lions and the Webby Awards.
+Senior mobile developer with 14 years shipping iOS, Android, Flutter and Kotlin Multiplatform apps for German, Swiss, UK and Thai clients. Built BUZZWOO!'s in-house RLAX booking app on Android (4.9-star rating, 10K+ downloads, 73 releases) and the company's AI plugin for mobile developers. Mentors Flutter developers. Sole mobile developer of the Royal Society for Blind Children's audiobook app, whose campaign was recognized at Cannes Lions and the Webby Awards.
 
 ## Experience
 
 ### Senior Mobile Developer, BUZZWOO! GmbH & Co. KG (Sep 2016 – Present)
 Chiang Mai, Thailand · Remote with German teams · client apps for brands in Germany, Switzerland and the UK, plus in-house products
 - Mentored two mid-level Flutter developers and one Flutter intern through code review, onboarding and project handovers
-- Built the company's Claude Code plugin that helps mobile developers port features between iOS and Android and find differences
+- Built the company's Claude Code plugin that helps mobile developers port features between iOS and Android and check they match
 - Authored the company Android Kotlin style guide and project template (MVVM, Dagger, CI, fastlane track promotion)
-- Maintained Apple Enterprise signing infrastructure with fastlane match for 16 in-house and client apps
+- Maintained iOS code signing with fastlane match for 16 in-house and client apps
 - Set up GitLab CI and fastlane release pipelines across Android, iOS and Flutter client apps
 
 **RLAX** · Lead Android Developer, iOS contributor · Android · iOS (2020 – 2026) · rlax.com
@@ -33,7 +33,7 @@ Google Play: https://play.google.com/store/apps/details?id=de.buzzwoo.rlax
 **Bedtime Donations** · Sole Flutter Developer · Flutter · iOS · Android (2025) · bedtime-donations.com
 Stack: Flutter, GetX, just_audio, ffmpeg, Firebase
 Google Play: https://play.google.com/store/apps/details?id=de.buzzwoo.BedtimeDonations · App Store: https://apps.apple.com/app/id6751262460
-- Built the Royal Society for Blind Children's audiobook app, recognized at Cannes Lions and the Webby Awards
+- Built the Royal Society for Blind Children's audiobook app, whose campaign was recognized at Cannes Lions and the Webby Awards
 - Developed the app alone from first commit to App Store and Google Play release (5K+ iOS, 1K+ Android downloads)
 - Made the app work with VoiceOver and TalkBack by adding semantic labels and fixing focus order
 - Built an EPUB reader that records the user's voice with sentence highlighting, plus an audiobook player with lock-screen controls
@@ -42,14 +42,13 @@ Google Play: https://play.google.com/store/apps/details?id=de.buzzwoo.BedtimeDon
 **Youth football training app, pre-launch, Germany** · Lead Mobile Developer · iOS · Android (2026)
 Stack: SwiftUI, Jetpack Compose, RevenueCat, Firebase Cloud Messaging, fastlane
 - Led native iOS and Android delivery for a youth football training product in a four-person team (PM, backend, two mobile)
-- Co-designed drill API contracts with the backend developer, then built server-driven training plans and benchmark tests on iOS and Android
-- Wrote 65 architecture decision records covering server-driven drills, localization and error flows
-- Delivered iOS and Android features in parallel by directing seven Claude Code agents from reviewed plans and ADRs
+- Co-designed drill API contracts with the backend developer and built server-driven training plans and player assessments on iOS and Android
+- Prevented lost workout results by saving finished sessions on the device and resending until the server confirmed
+- Directed seven Claude Code agents to build iOS and Android features in parallel from reviewed plans and ADRs
 - Reviewed 71 merge requests; smaller MRs and automated review cut median turnaround from 24 to under 2 hours
 - Integrated subscriptions with RevenueCat, StoreKit and Play Billing, plus push notifications and a native video player
-- Built a SwiftUI and Jetpack Compose design system and redesigned the full app on both platforms behind a feature flag
-- Built the native iOS video player, Sign in with Apple and StoreKit subscriptions, backed by an in-app purchase test suite
-- Built an in-app WKWebView browser in SwiftUI that blocks off-host navigation, with a matching web view on Android
+- Built the app's design system in SwiftUI and Jetpack Compose, then replaced the MVP's UI on both platforms
+- Built the native iOS video player, Sign in with Apple and StoreKit subscriptions, with a purchase test suite
 - Built an error-handling system with an error matrix and dedicated error screens on both platforms
 
 **DoenerCheck** · Mobile Developer (project takeover) · KMP · iOS · Android (2026) · doenercheck.app
@@ -91,7 +90,7 @@ Stack: Flutter, BLoC, get_it, freezed, Hive, fastlane
 - Created the therapist-side Flutter app, used by 729 therapists to date, and shipped 64 production releases to both stores
 - Built job broadcast and integrated PromptPay QR payments, letting therapists accept bookings and get paid in-app
 - Added Gherkin BDD tests, SonarQube and a GitLab CI pipeline with staging and production lanes
-- Built background location tracking of therapists through platform channels to native iOS and Android location services
+- Built background location tracking for therapists through platform channels to native iOS and Android location services
 
 **Nubert nuReality** · Lead Android Developer · Android (2019 – 2023) · nubert.de/en
 Stack: Kotlin, Coroutines, ARCore, Sceneform, MVVM, Dagger, Room
