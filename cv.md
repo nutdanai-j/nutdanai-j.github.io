@@ -4,14 +4,14 @@ Senior Mobile Developer · iOS · Android · Flutter
 Email: nutdanai.jantarawong@gmail.com | LinkedIn: linkedin.com/in/nutdanai-jantarawong | Web: nutdanai-j.github.io | Chiang Mai, Thailand (UTC+7) · Open to remote or relocation
 
 ## Summary
-Senior mobile developer with 14 years shipping iOS, Android, Flutter and Kotlin Multiplatform apps for German, Swiss, UK and Thai clients. Built BUZZWOO!'s in-house RLAX booking app on Android (4.9-star rating, 10K+ downloads, 73 releases), mentors Flutter developers and built the company's AI plugin for mobile developers. Sole mobile developer of the Royal Society for Blind Children's audiobook app, recognised at Cannes Lions and the Webby Awards.
+Senior mobile developer with 14 years shipping iOS, Android, Flutter and Kotlin Multiplatform apps for German, Swiss, UK and Thai clients. Built BUZZWOO!'s in-house RLAX booking app on Android (4.9-star rating, 10K+ downloads, 73 releases) and the company's AI plugin for mobile developers. Mentors Flutter developers. Sole mobile developer of the Royal Society for Blind Children's audiobook app, recognized at Cannes Lions and the Webby Awards.
 
 ## Experience
 
 ### Senior Mobile Developer, BUZZWOO! GmbH & Co. KG (Sep 2016 – Present)
 Chiang Mai, Thailand · Remote with German teams · client apps for brands in Germany, Switzerland and the UK, plus in-house products
 - Mentored two mid-level Flutter developers and one Flutter intern through code review, onboarding and project handovers
-- Built the company's Claude Code mobile plugin for all mobile developers: an iOS–Android feature-transposition skill and parity auditor
+- Built the company's Claude Code plugin that helps mobile developers port features between iOS and Android and find differences
 - Authored the company Android Kotlin style guide and project template (MVVM, Dagger, CI, fastlane track promotion)
 - Maintained Apple Enterprise signing infrastructure with fastlane match for 16 in-house and client apps
 - Set up GitLab CI and fastlane release pipelines across Android, iOS and Flutter client apps
@@ -26,15 +26,16 @@ Google Play: https://play.google.com/store/apps/details?id=de.buzzwoo.rlax
 - Migrated most of the app from XML and Fragment screens to Jetpack Compose, including the new Home Care booking vertical
 - Fixed cold-start, Compose list-key and fragment-lifecycle crashes, then added a startup test to catch regressions
 - Built in-app chat with Firestore, push notifications, deep links and read receipts
+- Connected web survey forms to native Android booking screens, closing the web view automatically on submission, with unit tests
 - Built a Play vitals tool that clusters crashes and ANRs per build, then fixed the app's largest crash cluster
 - Modernized the build with a version catalog, detekt and lint baselines, targetSdk 36 and 16 KB page-size compliance
 
 **Bedtime Donations** · Sole Flutter Developer · Flutter · iOS · Android (2025) · bedtime-donations.com
 Stack: Flutter, GetX, just_audio, ffmpeg, Firebase
 Google Play: https://play.google.com/store/apps/details?id=de.buzzwoo.BedtimeDonations · App Store: https://apps.apple.com/app/id6751262460
-- Built the Royal Society for Blind Children's audiobook app, recognised at Cannes Lions and the Webby Awards
+- Built the Royal Society for Blind Children's audiobook app, recognized at Cannes Lions and the Webby Awards
 - Developed the app alone from first commit to App Store and Google Play release (5K+ iOS, 1K+ Android downloads)
-- Shaped an accessibility-first UX and made the app work with VoiceOver and TalkBack, using semantic labels and focus order
+- Made the app work with VoiceOver and TalkBack by adding semantic labels and fixing focus order
 - Built an EPUB reader that records the user's voice with sentence highlighting, plus an audiobook player with lock-screen controls
 - Built a custom card-swipe carousel with hand-tuned Flutter animations
 
@@ -42,18 +43,22 @@ Google Play: https://play.google.com/store/apps/details?id=de.buzzwoo.BedtimeDon
 Stack: SwiftUI, Jetpack Compose, RevenueCat, Firebase Cloud Messaging, fastlane
 - Led native iOS and Android delivery for a youth football training product in a four-person team (PM, backend, two mobile)
 - Co-designed drill API contracts with the backend developer, then built server-driven training plans and benchmark tests on iOS and Android
-- Authored all 65 architecture decision records, weighing trade-offs for server-driven drills, localization and error flows
+- Wrote 65 architecture decision records covering server-driven drills, localization and error flows
 - Delivered iOS and Android features in parallel by directing seven Claude Code agents from reviewed plans and ADRs
-- Reviewed 71 teammate merge requests; with automated review and smaller MRs, median turnaround fell from 24 to under 2 hours
+- Reviewed 71 merge requests; smaller MRs and automated review cut median turnaround from 24 to under 2 hours
 - Integrated subscriptions with RevenueCat, StoreKit and Play Billing, plus push notifications and a native video player
+- Built a SwiftUI and Jetpack Compose design system and redesigned the full app on both platforms behind a feature flag
+- Built the native iOS video player, Sign in with Apple and StoreKit subscriptions, backed by an in-app purchase test suite
+- Built an in-app WKWebView browser in SwiftUI that blocks off-host navigation, with a matching web view on Android
 - Built an error-handling system with an error matrix and dedicated error screens on both platforms
 
 **DoenerCheck** · Mobile Developer (project takeover) · KMP · iOS · Android (2026) · doenercheck.app
 Stack: Kotlin Multiplatform, Ktor, SQLDelight, kotlinx.serialization, SwiftUI, Jetpack Compose, Koin
-- Took over a Kotlin Multiplatform app from another agency, re-homing APIs and replacing Sentry with Firebase Crashlytics
+- Took over a Kotlin Multiplatform app from another agency, migrated its API domain and replaced Sentry with Firebase Crashlytics
 - Fixed shared KMP networking and error handling, including request timeouts, and added unit tests for the shared modules
 - Added Firebase push on both platforms and set up dev/prod flavors and Kover coverage
 - Set up fastlane delivery to TestFlight, Firebase App Distribution and Google Play
+- Fixed Swift force-try crashes, added push notifications and completed the Privacy Manifest in a modular iOS app (Swift packages)
 
 **Stuwe** · Flutter Developer (project takeover) · Flutter · iOS · Android (2024 – 2026) · my-stuwe.de
 Stack: Flutter, Firebase App Distribution
@@ -66,7 +71,7 @@ App Store: https://apps.apple.com/app/id1411417238
 Stack: Flutter, Clean Architecture, in-app purchases, Video player (better_player), OneSignal, ML Kit text recognition
 Google Play: https://play.google.com/store/apps/details?id=com.meetyourmaster.app · App Store: https://apps.apple.com/app/id1437803703
 - Built the video-learning app from the first commit through its production 2.0 launch
-- Implemented subscriptions and per-course purchases on both stores, plus encrypted offline video downloads
+- Implemented subscriptions and per-course purchases on both stores, plus offline video downloads protected against file copying
 - Shipped on-device ML Kit text recognition that reads redeem codes from the camera, plus social sign-in and Chromecast
 - Bridged native iOS AVPlayer and Android ExoPlayer into Flutter through platform channels
 
@@ -123,21 +128,21 @@ Chiang Mai, Thailand
 
 ## Skills
 - Languages: Kotlin, Swift, Dart, Java, Objective-C
-- Mobile UI: Jetpack Compose, SwiftUI, Flutter, Flutter Web, Flutter platform channels (Swift, Kotlin), Android Views (XML layouts), UIKit, tvOS (TVML), Accessibility (VoiceOver, TalkBack, semantics)
-- Architecture: MVVM, Clean Architecture, State management (BLoC / Cubit, GetX, Provider / Riverpod), Kotlin Multiplatform (KMM/KMP), Dependency injection (Dagger, Koin), Modularization, Server-driven UI
-- Data & Networking: Video playback (AVPlayer, ExoPlayer, JW Player, Chromecast), Retrofit, kotlinx.serialization, Room, Firebase (Firestore, Authentication), Secure storage, REST APIs / JSON, API contract design, OAuth, Offline support, Push notifications (FCM), In-app purchases (StoreKit, Play Billing, RevenueCat), Payments (Omise, PromptPay), Deep links
+- Mobile UI: Jetpack Compose, SwiftUI, Flutter, Flutter Web, Flutter platform channels (Swift, Kotlin), Android Views (XML layouts), UIKit, tvOS (TVML), Accessibility (VoiceOver, TalkBack, semantics), WKWebView, AR & camera (ARCore, OpenGL ES shaders)
+- Architecture: MVVM, Clean Architecture, State management (BLoC / Cubit, GetX, Provider / Riverpod), Kotlin Multiplatform (KMP), Dependency injection (Dagger, Koin), Modularization, Server-driven UI
+- Data & Networking: Video playback (AVPlayer, ExoPlayer, JW Player, Chromecast), Retrofit, kotlinx.serialization, Room, Firebase (Firestore, Authentication), Secure storage, REST APIs / JSON, API contract design, OAuth, Push notifications (FCM), In-app purchases (StoreKit, Play Billing, RevenueCat), Payments (Omise, PromptPay), Deep links
 - Concurrency & Testing: Kotlin Coroutines & Flow, Swift Concurrency (async/await), XCTest, JUnit, Compose UI tests, Flutter widget & unit tests, BDD (Gherkin), Selenium, Robot Framework, Appium
-- CI/CD & Release: fastlane, GitLab CI, Gradle (build variants, flavors), Google Play Console, App Store Connect, Firebase App Distribution, SonarQube, Git
-- Monitoring & Analytics: Firebase Crashlytics, Sentry, Firebase Analytics, Mixpanel, Performance monitoring, Android Studio Profiler, Memory leak analysis, Crash & ANR analysis (Play vitals)
+- CI/CD & Release: fastlane, GitLab CI, Gradle (build variants, flavors), Google Play Console, Swift Package Manager, App Store Connect, Firebase App Distribution, SonarQube, Git
+- Monitoring & Analytics: Firebase Crashlytics, Sentry, Firebase Analytics, Mixpanel, Android Studio Profiler, Memory leak analysis, Crash & ANR analysis (Play vitals)
 - Ways of Working: Agile / Scrum, JIRA, Bitbucket, Docker (local test servers), Code review, Architecture decision records
 - AI-assisted Development: Claude Code (custom plugin, skills, agents, hooks), AI-assisted code review (GitLab), Multi-agent workflows, Figma MCP (design-to-code)
-- AI in Apps: On-device ML (Google ML Kit text recognition), AR & camera (ARCore, OpenGL ES shaders)
+- AI in Apps: On-device ML (Google ML Kit text recognition)
 
 ## Education
 - B.S. Software Engineering, Chiang Mai University (2009 – 2013)
 
 ## Awards
-- Webby People's Voice (Accessibility & Inclusion), Cannes Lions 3× Bronze, One Show Gold, NYF Grand Prix, Bedtime Donations campaign for the Royal Society for Blind Children (2026): sole Flutter developer of the recognised app
+- Webby People's Voice (Accessibility & Inclusion), Cannes Lions 3× Bronze, One Show Gold, NYF Grand Prix, Bedtime Donations campaign for the Royal Society for Blind Children (2026): sole Flutter developer of the recognized app
 - Best Innovation, International ICT Innovative Services Contest, National Taiwan University (2012): iAirPollution iOS app
 
 ## Languages

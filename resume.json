@@ -5,7 +5,7 @@
     "label": "Senior Mobile Developer · iOS · Android · Flutter",
     "email": "nutdanai.jantarawong@gmail.com",
     "url": "https://nutdanai-j.github.io/",
-    "summary": "Senior mobile developer with 14 years shipping iOS, Android, Flutter and Kotlin Multiplatform apps for German, Swiss, UK and Thai clients. Built BUZZWOO!'s in-house RLAX booking app on Android (4.9-star rating, 10K+ downloads, 73 releases), mentors Flutter developers and built the company's AI plugin for mobile developers. Sole mobile developer of the Royal Society for Blind Children's audiobook app, recognised at Cannes Lions and the Webby Awards.",
+    "summary": "Senior mobile developer with 14 years shipping iOS, Android, Flutter and Kotlin Multiplatform apps for German, Swiss, UK and Thai clients. Built BUZZWOO!'s in-house RLAX booking app on Android (4.9-star rating, 10K+ downloads, 73 releases) and the company's AI plugin for mobile developers. Mentors Flutter developers. Sole mobile developer of the Royal Society for Blind Children's audiobook app, recognized at Cannes Lions and the Webby Awards.",
     "location": {
       "city": "Chiang Mai",
       "countryCode": "TH"
@@ -25,7 +25,7 @@
       "startDate": "2016-09",
       "highlights": [
         "Mentored two mid-level Flutter developers and one Flutter intern through code review, onboarding and project handovers",
-        "Built the company's Claude Code mobile plugin for all mobile developers: an iOS–Android feature-transposition skill and parity auditor",
+        "Built the company's Claude Code plugin that helps mobile developers port features between iOS and Android and find differences",
         "Authored the company Android Kotlin style guide and project template (MVVM, Dagger, CI, fastlane track promotion)",
         "Maintained Apple Enterprise signing infrastructure with fastlane match for 16 in-house and client apps",
         "Set up GitLab CI and fastlane release pipelines across Android, iOS and Flutter client apps"
@@ -62,6 +62,7 @@
         "Migrated most of the app from XML and Fragment screens to Jetpack Compose, including the new Home Care booking vertical",
         "Fixed cold-start, Compose list-key and fragment-lifecycle crashes, then added a startup test to catch regressions",
         "Built in-app chat with Firestore, push notifications, deep links and read receipts",
+        "Connected web survey forms to native Android booking screens, closing the web view automatically on submission, with unit tests",
         "Built a Play vitals tool that clusters crashes and ANRs per build, then fixed the app's largest crash cluster",
         "Modernized the build with a version catalog, detekt and lint baselines, targetSdk 36 and 16 KB page-size compliance"
       ],
@@ -90,9 +91,9 @@
       "endDate": "2025-09",
       "url": "https://bedtime-donations.com",
       "highlights": [
-        "Built the Royal Society for Blind Children's audiobook app, recognised at Cannes Lions and the Webby Awards",
+        "Built the Royal Society for Blind Children's audiobook app, recognized at Cannes Lions and the Webby Awards",
         "Developed the app alone from first commit to App Store and Google Play release (5K+ iOS, 1K+ Android downloads)",
-        "Shaped an accessibility-first UX and made the app work with VoiceOver and TalkBack, using semantic labels and focus order",
+        "Made the app work with VoiceOver and TalkBack by adding semantic labels and fixing focus order",
         "Built an EPUB reader that records the user's voice with sentence highlighting, plus an audiobook player with lock-screen controls",
         "Built a custom card-swipe carousel with hand-tuned Flutter animations"
       ],
@@ -117,10 +118,13 @@
       "highlights": [
         "Led native iOS and Android delivery for a youth football training product in a four-person team (PM, backend, two mobile)",
         "Co-designed drill API contracts with the backend developer, then built server-driven training plans and benchmark tests on iOS and Android",
-        "Authored all 65 architecture decision records, weighing trade-offs for server-driven drills, localization and error flows",
+        "Wrote 65 architecture decision records covering server-driven drills, localization and error flows",
         "Delivered iOS and Android features in parallel by directing seven Claude Code agents from reviewed plans and ADRs",
-        "Reviewed 71 teammate merge requests; with automated review and smaller MRs, median turnaround fell from 24 to under 2 hours",
+        "Reviewed 71 merge requests; smaller MRs and automated review cut median turnaround from 24 to under 2 hours",
         "Integrated subscriptions with RevenueCat, StoreKit and Play Billing, plus push notifications and a native video player",
+        "Built a SwiftUI and Jetpack Compose design system and redesigned the full app on both platforms behind a feature flag",
+        "Built the native iOS video player, Sign in with Apple and StoreKit subscriptions, backed by an in-app purchase test suite",
+        "Built an in-app WKWebView browser in SwiftUI that blocks off-host navigation, with a matching web view on Android",
         "Built an error-handling system with an error matrix and dedicated error screens on both platforms"
       ],
       "keywords": [
@@ -143,10 +147,11 @@
       "endDate": "2026-03",
       "url": "https://doenercheck.app",
       "highlights": [
-        "Took over a Kotlin Multiplatform app from another agency, re-homing APIs and replacing Sentry with Firebase Crashlytics",
+        "Took over a Kotlin Multiplatform app from another agency, migrated its API domain and replaced Sentry with Firebase Crashlytics",
         "Fixed shared KMP networking and error handling, including request timeouts, and added unit tests for the shared modules",
         "Added Firebase push on both platforms and set up dev/prod flavors and Kover coverage",
-        "Set up fastlane delivery to TestFlight, Firebase App Distribution and Google Play"
+        "Set up fastlane delivery to TestFlight, Firebase App Distribution and Google Play",
+        "Fixed Swift force-try crashes, added push notifications and completed the Privacy Manifest in a modular iOS app (Swift packages)"
       ],
       "keywords": [
         "Kotlin Multiplatform",
@@ -192,7 +197,7 @@
       "url": "https://meetyourmaster.de",
       "highlights": [
         "Built the video-learning app from the first commit through its production 2.0 launch",
-        "Implemented subscriptions and per-course purchases on both stores, plus encrypted offline video downloads",
+        "Implemented subscriptions and per-course purchases on both stores, plus offline video downloads protected against file copying",
         "Shipped on-device ML Kit text recognition that reads redeem codes from the camera, plus social sign-in and Chromecast",
         "Bridged native iOS AVPlayer and Android ExoPlayer into Flutter through platform channels"
       ],
@@ -282,7 +287,7 @@
       "roles": [
         "Lead Android Developer"
       ],
-      "description": "AR speaker catalogue app for a German audio brand",
+      "description": "AR speaker catalog app for a German audio brand",
       "startDate": "2019-05",
       "endDate": "2023-09",
       "url": "https://nubert.de/en",
@@ -412,7 +417,9 @@
         "Android Views (XML layouts)",
         "UIKit",
         "tvOS (TVML)",
-        "Accessibility (VoiceOver, TalkBack, semantics)"
+        "Accessibility (VoiceOver, TalkBack, semantics)",
+        "WKWebView",
+        "AR & camera (ARCore, OpenGL ES shaders)"
       ]
     },
     {
@@ -421,7 +428,7 @@
         "MVVM",
         "Clean Architecture",
         "State management (BLoC / Cubit, GetX, Provider / Riverpod)",
-        "Kotlin Multiplatform (KMM/KMP)",
+        "Kotlin Multiplatform (KMP)",
         "Dependency injection (Dagger, Koin)",
         "Modularization",
         "Server-driven UI"
@@ -439,7 +446,6 @@
         "REST APIs / JSON",
         "API contract design",
         "OAuth",
-        "Offline support",
         "Push notifications (FCM)",
         "In-app purchases (StoreKit, Play Billing, RevenueCat)",
         "Payments (Omise, PromptPay)",
@@ -466,6 +472,7 @@
         "GitLab CI",
         "Gradle (build variants, flavors)",
         "Google Play Console",
+        "Swift Package Manager",
         "App Store Connect",
         "Firebase App Distribution",
         "SonarQube",
@@ -478,7 +485,6 @@
         "Firebase Crashlytics",
         "Sentry",
         "Firebase Analytics, Mixpanel",
-        "Performance monitoring",
         "Android Studio Profiler",
         "Memory leak analysis",
         "Crash & ANR analysis (Play vitals)"
@@ -507,8 +513,7 @@
     {
       "name": "AI in Apps",
       "keywords": [
-        "On-device ML (Google ML Kit text recognition)",
-        "AR & camera (ARCore, OpenGL ES shaders)"
+        "On-device ML (Google ML Kit text recognition)"
       ]
     }
   ],
@@ -526,7 +531,7 @@
       "title": "Webby People's Voice (Accessibility & Inclusion), Cannes Lions 3× Bronze, One Show Gold, NYF Grand Prix",
       "date": "2026",
       "awarder": "Bedtime Donations campaign for the Royal Society for Blind Children",
-      "summary": "sole Flutter developer of the recognised app"
+      "summary": "sole Flutter developer of the recognized app"
     },
     {
       "title": "Best Innovation",
