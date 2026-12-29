@@ -4,14 +4,14 @@ Senior Mobile Developer · iOS · Android · Flutter
 Email: nutdanai.jantarawong@gmail.com | LinkedIn: linkedin.com/in/nutdanai-jantarawong | Web: nutdanai-j.github.io | Chiang Mai, Thailand (UTC+7) · Open to remote or relocation
 
 ## Summary
-Senior mobile developer with 14 years shipping iOS, Android, Flutter and Kotlin Multiplatform apps for German, Swiss, UK and Thai clients. Built BUZZWOO!'s in-house RLAX booking app on Android (4.9-star rating, 10K+ downloads, 73 releases) and the company's AI plugin for mobile developers. Mentors Flutter developers. Sole mobile developer of the Royal Society for Blind Children's audiobook app, whose campaign was recognized at Cannes Lions and the Webby Awards.
+Senior mobile developer with 14 years shipping iOS, Android, Flutter and Kotlin Multiplatform apps, including client apps for Germany, Switzerland and the UK. Built BUZZWOO!'s in-house RLAX booking app on Android (4.9-star rating, 10K+ downloads, 73 releases) and the company's AI plugin for mobile developers. Mentors Flutter developers. Sole mobile developer of the Royal Society for Blind Children's audiobook app, whose campaign was recognized at Cannes Lions and the Webby Awards.
 
 ## Experience
 
 ### Senior Mobile Developer, BUZZWOO! GmbH & Co. KG (Sep 2016 – Present)
 Chiang Mai, Thailand · Remote with German teams · client apps for brands in Germany, Switzerland and the UK, plus in-house products
 - Mentored two mid-level Flutter developers and one Flutter intern through code review, onboarding and project handovers
-- Built the company's Claude Code plugin that helps mobile developers port features between iOS and Android and check they match
+- Built the company's Claude Code plugin for porting features between iOS and Android and spotting differences
 - Authored the company Android Kotlin style guide and project template (MVVM, Dagger, CI, fastlane track promotion)
 - Maintained iOS code signing with fastlane match for 16 in-house and client apps
 - Set up GitLab CI and fastlane release pipelines across Android, iOS and Flutter client apps
@@ -21,7 +21,7 @@ Stack: Kotlin, Coroutines, Jetpack Compose, MVVM, Dagger, Retrofit, Firebase, Om
 Google Play: https://play.google.com/store/apps/details?id=de.buzzwoo.rlax
 - Built BUZZWOO!'s in-house wellness booking app RLAX on Android, shipping 73 Play Store releases (4.9-star rating, 10K+ downloads)
 - Co-developed SwiftUI features and App Store releases for the iOS app (10.5K downloads in 2026)
-- Cut Google Play user-perceived crash rate from 11% to 1.5% by triaging Sentry reports and fixing root causes
+- Cut Google Play user-perceived crash rate from 11% to 1.5% by using Sentry reports to find and fix crashes
 - Integrated Omise card payments end to end into the RLAX Android booking flow
 - Migrated most of the app from XML and Fragment screens to Jetpack Compose, including the new Home Care booking vertical
 - Fixed cold-start, Compose list-key and fragment-lifecycle crashes, then added a startup test to catch regressions
@@ -33,8 +33,7 @@ Google Play: https://play.google.com/store/apps/details?id=de.buzzwoo.rlax
 **Bedtime Donations** · Sole Flutter Developer · Flutter · iOS · Android (2025) · bedtime-donations.com
 Stack: Flutter, GetX, just_audio, ffmpeg, Firebase
 Google Play: https://play.google.com/store/apps/details?id=de.buzzwoo.BedtimeDonations · App Store: https://apps.apple.com/app/id6751262460
-- Built the Royal Society for Blind Children's audiobook app, whose campaign was recognized at Cannes Lions and the Webby Awards
-- Developed the app alone from first commit to App Store and Google Play release (5K+ iOS, 1K+ Android downloads)
+- Built the Royal Society for Blind Children's audiobook app alone and released it on both stores (5K+ iOS, 1K+ Android downloads)
 - Made the app work with VoiceOver and TalkBack by adding semantic labels and fixing focus order
 - Built an EPUB reader that records the user's voice with sentence highlighting, plus an audiobook player with lock-screen controls
 - Built a custom card-swipe carousel with hand-tuned Flutter animations
@@ -44,7 +43,7 @@ Stack: SwiftUI, Jetpack Compose, RevenueCat, Firebase Cloud Messaging, fastlane
 - Led native iOS and Android delivery for a youth football training product in a four-person team (PM, backend, two mobile)
 - Co-designed drill API contracts with the backend developer and built server-driven training plans and player assessments on iOS and Android
 - Prevented lost workout results by saving finished sessions on the device and resending until the server confirmed
-- Directed seven Claude Code agents to build iOS and Android features in parallel from reviewed plans and ADRs
+- Ran seven Claude Code agents in parallel to build iOS and Android features from reviewed plans and ADRs
 - Reviewed 71 merge requests; smaller MRs and automated review cut median turnaround from 24 to under 2 hours
 - Integrated subscriptions with RevenueCat, StoreKit and Play Billing, plus push notifications and a native video player
 - Built the app's design system in SwiftUI and Jetpack Compose, then replaced the MVP's UI on both platforms
