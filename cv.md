@@ -140,7 +140,7 @@ Chiang Mai, Thailand
 - B.S. Software Engineering, Chiang Mai University (2009 – 2013)
 
 ## Awards
-- Webby People's Voice (Accessibility & Inclusion), Cannes Lions 3× Bronze, One Show Gold, NYF Grand Prix, Bedtime Donations campaign for the Royal Society for Blind Children (2026): sole Flutter developer of the recognized app
+- Webby People's Voice (Accessibility & Inclusion), Cannes Lions 3× Bronze, One Show Gold, NYF Grand Prix, Bedtime Donations campaign for the Royal Society for Blind Children (2026): awarded to the campaign; sole developer of its app
 - Best Innovation, International ICT Innovative Services Contest, National Taiwan University (2012): iAirPollution iOS app
 
 ## Languages
