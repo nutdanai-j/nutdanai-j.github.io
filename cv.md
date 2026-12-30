@@ -70,8 +70,8 @@ Stack: Flutter, Clean Architecture, in-app purchases, Video player (better_playe
 Google Play: https://play.google.com/store/apps/details?id=com.meetyourmaster.app · App Store: https://apps.apple.com/app/id1437803703
 - Built the video-learning app from the first commit through its production 2.0 launch
 - Implemented subscriptions and per-course purchases on both stores, plus offline video downloads protected against file copying
-- Shipped on-device ML Kit text recognition that reads redeem codes from the camera, plus social sign-in and Chromecast
-- Bridged native iOS AVPlayer and Android ExoPlayer into Flutter through platform channels
+- Shipped on-device ML Kit text recognition that reads redeem codes from the camera, plus social sign-in
+- Built a native iOS player with AVPlayer and connected it to Flutter through platform channels, adding AirPlay and picture-in-picture
 
 **ORS** · Lead Flutter Developer · Flutter · iOS · Android (2022 – 2026)
 Stack: Flutter, Firebase Cloud Messaging, QR scanning, fastlane
@@ -128,8 +128,8 @@ Chiang Mai, Thailand
 - Languages: Kotlin, Swift, Dart, Java, Objective-C
 - Mobile UI: Jetpack Compose, SwiftUI, Flutter, Flutter Web, Flutter platform channels (Swift, Kotlin), Android Views (XML layouts), UIKit, tvOS (TVML), Accessibility (VoiceOver, TalkBack, semantics), WKWebView, AR & camera (ARCore, OpenGL ES shaders)
 - Architecture: MVVM, Clean Architecture, State management (BLoC / Cubit, GetX, Provider / Riverpod), Kotlin Multiplatform (KMP), Dependency injection (Dagger, Koin), Modularization, Server-driven UI
-- Data & Networking: Video playback (AVPlayer, ExoPlayer, JW Player, Chromecast), Retrofit, kotlinx.serialization, Room, Firebase (Firestore, Authentication), Secure storage, REST APIs / JSON, API contract design, OAuth, Push notifications (FCM), In-app purchases (StoreKit, Play Billing, RevenueCat), Payments (Omise, PromptPay), Deep links
-- Concurrency & Testing: Kotlin Coroutines & Flow, Swift Concurrency (async/await), XCTest, JUnit, Compose UI tests, Flutter widget & unit tests, BDD (Gherkin), Selenium, Robot Framework, Appium
+- Data & Networking: Video playback (AVPlayer, ExoPlayer, JW Player, Chromecast), Retrofit, kotlinx.serialization, Room, Firebase (Firestore, Authentication), Secure storage, REST APIs / JSON, GraphQL (video API), API contract design, OAuth, Push notifications (FCM), In-app purchases (StoreKit, Play Billing, RevenueCat), Payments (Omise, PromptPay), Deep links
+- Concurrency & Testing: Kotlin Coroutines & Flow, Swift Concurrency (async/await), XCTest, JUnit, Compose UI tests, Flutter widget & unit tests, BDD (Gherkin), Espresso, Selenium, Robot Framework
 - CI/CD & Release: fastlane, GitLab CI, Gradle (build variants, flavors), Google Play Console, Swift Package Manager, App Store Connect, Firebase App Distribution, SonarQube, Git
 - Monitoring & Analytics: Firebase Crashlytics, Sentry, Firebase Analytics, Mixpanel, Android Studio Profiler, Memory leak analysis, Crash & ANR analysis (Play vitals)
 - Ways of Working: Agile / Scrum, JIRA, Bitbucket, Docker (local test servers), Code review, Architecture decision records

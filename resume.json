@@ -196,8 +196,8 @@
       "highlights": [
         "Built the video-learning app from the first commit through its production 2.0 launch",
         "Implemented subscriptions and per-course purchases on both stores, plus offline video downloads protected against file copying",
-        "Shipped on-device ML Kit text recognition that reads redeem codes from the camera, plus social sign-in and Chromecast",
-        "Bridged native iOS AVPlayer and Android ExoPlayer into Flutter through platform channels"
+        "Shipped on-device ML Kit text recognition that reads redeem codes from the camera, plus social sign-in",
+        "Built a native iOS player with AVPlayer and connected it to Flutter through platform channels, adding AirPlay and picture-in-picture"
       ],
       "keywords": [
         "Flutter",
@@ -442,6 +442,7 @@
         "Firebase (Firestore, Authentication)",
         "Secure storage",
         "REST APIs / JSON",
+        "GraphQL (video API)",
         "API contract design",
         "OAuth",
         "Push notifications (FCM)",
@@ -460,7 +461,8 @@
         "Compose UI tests",
         "Flutter widget & unit tests",
         "BDD (Gherkin)",
-        "Selenium, Robot Framework, Appium"
+        "Espresso",
+        "Selenium, Robot Framework"
       ]
     },
     {
